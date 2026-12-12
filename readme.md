@@ -1,6 +1,6 @@
 # Орбита · Поддержка студентов
-## Запуск на Windows в PowerShell
-1) git clone https://github.com/Husab-connect/Orbita_CatBoost.git
+## Запуск на Windows 
+1)git clone https://github.com/Husab-connect/Orbita_CatBoost.git
 
 2)cd Orbita_CatBoost
 
