@@ -5,6 +5,7 @@
 2)cd Orbita_CatBoost
 
 3)py -m venv .venv
+
 4)Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
 5).\.venv\Scripts\Activate.ps1
