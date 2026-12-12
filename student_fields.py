@@ -51,7 +51,7 @@ LIMITS = {
     "attendance_pct": (0.0, 100.0),
     "sem1_credits_passed_pct": (0.0, 100.0),
     "stress_index": (1.0, 10.0),
-    "sem1_gpa": (0.0, 4.0),
+    "sem1_gpa": (2.0, 5.0),
     "high_school_gpa": (0.0, 4.0),
     "age_at_enrollment": (1.0, None),
 }
