@@ -8,7 +8,7 @@
 
 4)Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 
-5).\.venv\Scripts\Activate.ps1
+5).venv\Scripts\Activate.ps1
 
 6)python -m pip install -r requirements.txt
 
