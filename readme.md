@@ -1,17 +1,43 @@
-# Орбита · Поддержка студентов
-## Запуск на Windows 
-1)git clone https://github.com/Husab-connect/Orbita_CatBoost.git
+#  Орбита · Поддержка студентов
 
-2)cd Orbita_CatBoost
+Демонстрационный прототип сервиса для ранней оценки риска прекращения обучения. 
+Проект помогает университетской службе поддержки вовремя замечать трудности студентов и предлагать им добровольную помощь.
 
-3)py -m venv .venv
 
-4)Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+##  Инструкция по запуску (Windows)
 
-5).venv\Scripts\Activate.ps1
+Чтобы запустить проект, вам понадобятся **VS Code** и установленный **Python**. 
+Выполните следующие шаги строго по порядку:
 
-6)python -m pip install -r requirements.txt
+### Шаг 1: Подготовка рабочей среды
+1. Откройте **VS Code**.
+2. В верхнем меню выберите **File → New Window** (Файл → Новое окно), чтобы открыть пустое окно.
+3. В новом окне откройте терминал: **Terminal → New Terminal** (или нажмите `` Ctrl + ` ``).
 
-7)python train.py
+### Шаг 2: Клонирование и настройка проекта
+Вставьте эти команды в терминал по одной и нажимайте **Enter** после каждой:
 
-8)python -m streamlit run app.py
+```powershell
+# 1. Скачиваем проект с GitHub
+git clone https://github.com/Husab-connect/Orbita_CatBoost.git
+
+# 2. Переходим в папку проекта
+cd Orbita_CatBoost
+
+# 3. Создаем виртуальное окружение
+py -m venv .venv
+
+# 4. Разрешаем выполнение скриптов в PowerShell (одноразовая мера)
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+# 5. Активируем окружение (ОБРАТИТЕ ВНИМАНИЕ НА ТОЧКУ И СЛЭШ В НАЧАЛЕ!)
+.venv\Scripts\Activate.ps1
+
+# 6. Устанавливаем все необходимые библиотеки
+python -m pip install -r requirements.txt
+
+# 7. Обучаем модель (создаст файл models/best_model.joblib)
+python train.py
+
+# 8. Запускаем приложение
+python -m streamlit run app.py
