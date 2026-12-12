@@ -1,7 +1,7 @@
 # Орбита · Поддержка студентов
 ## Запуск на Windows в PowerShell
 
-1) git clone https://github.com/Husab-connect/Orbita_CatBoost.git
+1) git clone https://github.com/Husab-connect/Orbita_CatBoost.git\n
 2)cd Orbita_CatBoost
 3)py -m venv .venv
 4)Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
